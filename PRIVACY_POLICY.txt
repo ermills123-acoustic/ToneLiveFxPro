@@ -1,0 +1,14 @@
+Privacy statement:
+ToneLive FX Pro processes audio and Bluetooth MIDI locally on the device.
+
+The app uses:
+- Microphone / audio input permission only for live processing chosen by the user.
+- Bluetooth permissions only to scan for and connect to MIDI controllers chosen by the user.
+- Local app storage for presets, MIDI mappings, and related settings.
+
+The app does not intentionally:
+- collect personal information,
+- sell or share user data with third parties,
+- require account creation for the current build.
+
+App data may be removed by clearing app storage or uninstalling the app.
